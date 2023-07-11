@@ -1,8 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-
-![1b1dfc05c432d358d35ee41c71b0e907](https://github.com/huanglallen/HerosConquest/assets/115672875/30610a11-f55f-4f64-9e56-ee98bd3f424a)
+![dc209eadd206a80819a7f86089f271be](https://github.com/huanglallen/HerosConquest/assets/115672875/f6d967f0-7d07-4609-86a1-c0bae0c1743e)
 
 ## Backend Routes
 
@@ -25,3 +24,6 @@ Returns the information for the logged in user
 
 `DELETE /api/auth/`
 * Logs out a user
+
+`GET /api/heroes/userId`
+* Gets all the heroes that belong to the 
