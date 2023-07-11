@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
-## Database Schema
-![dc209eadd206a80819a7f86089f271be](https://github.com/huanglallen/HerosConquest/assets/115672875/f6d967f0-7d07-4609-86a1-c0bae0c1743e)
+## Database Schem
+![27084e6d73dfa242505a80696bc5779b](https://github.com/huanglallen/HerosConquest/assets/115672875/cbb73b2b-c3fa-44a6-93d0-208004fa3dd1)
 
 ## Backend Routes
 
@@ -26,4 +26,11 @@ Returns the information for the logged in user
 * Logs out a user
 
 `GET /api/heroes/userId`
-* Gets all the heroes that belong to the 
+* Gets all the heroes that belong to the user
+
+`POST /api/heroes/create`
+* Creates a new hero for the logged-in user
+
+`PUT /api/heroes/heroId`
+* Updates the 
+
