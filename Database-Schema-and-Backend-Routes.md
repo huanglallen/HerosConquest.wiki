@@ -27,16 +27,16 @@ Returns the information for the logged in user
 
 
 ### Heroes
-`GET /api/heroes/userId`
+`GET /api/heroes/:userId`
 * Gets all the heroes that belong to the user
 
 `POST /api/heroes/create`
 * Creates a new hero for the logged-in user
 
-`PUT /api/heroes/heroId`
+`PUT /api/heroes/:heroId`
 * Updates the hero's xp or level after a successful battle
 
-`DELETE /api/heroes/heroId`
+`DELETE /api/heroes/:heroId`
 * Deletes the hero
 
 ### Battles
