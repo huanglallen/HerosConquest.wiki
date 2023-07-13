@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-![a29764f0cc860da5922f6fca2688c3a0](https://github.com/huanglallen/HerosConquest/assets/115672875/53f1283f-ff72-4782-8753-ae71521371bd)
+![41b8b58b8d67da8d270e80a5555bc402](https://github.com/huanglallen/HerosConquest/assets/115672875/1122d7a5-c68d-460f-8771-8c3163c51d5b)
 
 ## Backend Routes
 
