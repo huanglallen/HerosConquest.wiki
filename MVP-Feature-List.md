@@ -27,8 +27,8 @@ Hero's Conquest, an RPG game played on the browser that allows players to create
 * Logged-in users will be able to spend coins to increase their stats.
 
 # Bonus Features
-## 5. User Profile
-* Logged-in users will be able to view their own profile and see their "Lifetime Stats".
+## 5. Top Leaderboard
+* displays the top heroes in the game throughout all users!
 
 ## 6. Help Feature
 * Users will be able to click on a `?` icon on the bottom left of the browser. When it is clicked, an image of a Hero will display with a helpful message, depending on what route the user is in.
